@@ -44,4 +44,4 @@ This is a simulation-only educational project, not a validated vehicle controlle
 - Evaluate accuracy versus online computation cost.
 - Investigate transfer to real mobile robots.
 
-Lecture notes, third-party papers, assignment solutions and student identifiers are excluded from this portfolio package.
+See [coursework](coursework/README.md) for additional student coding assignments. Lecture notes, third-party papers, instructor-provided solutions and student identifiers are excluded.
